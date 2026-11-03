@@ -140,9 +140,10 @@ change rarely writes, so they build up over many changes and authors.
 
 Full version with citations: thesis Section 5.3, Table 5.1.
 
-## Main limitations
+## Future work and perspectives
 
-SOLID adherence is not measured cost or defects. The judge is an LLM of the same family as one
-agent. Only Java has an independent-tool check, and for OCP that check agrees at kappa 0.122 only.
-Agents chose their own tasks, so results are associations. Reviewed rejections are few. Full list:
-thesis Section 5.5.
+The study measures SOLID adherence, so linking flags to later cost and defects is the next step. Only
+Java has an independent-tool check, and for OCP that check agrees at kappa 0.122 only. Agents chose
+their own tasks, so results are associations, and classifying the tasks would extend this. Reviewed
+rejections are few, and a corpus with more of them would show what reviewers select on. Full list:
+thesis Section 5.6.

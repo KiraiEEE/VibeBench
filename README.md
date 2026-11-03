@@ -31,7 +31,7 @@ Application to Software Design Principles* (ISSAT Sousse, 2025/2026).
   roughly doubles the odds of a flag (odds ratio 1.88 to 2.18). Only one agent difference holds in
   both languages: Claude Code gets more Open/Closed flags (odds ratio 2.22 in Java, 2.09 in Python).
 - **Two principles can be measured well, three can only be screened.** New import cycles
-  (Dependency Inversion) and refused bequest (Liskov) agree closely with the judge. The Single
+  (Dependency Inversion) and refused bequest (Liskov) have high precision. The Single
   Responsibility, Open/Closed and Interface Segregation detectors point at code worth reading, but
   most of their flags are not real violations.
 - **Merged code looks like unreviewed code in Java.** In Python, merged code has fewer flags than

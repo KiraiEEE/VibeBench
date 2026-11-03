@@ -22,7 +22,7 @@ thesis once described Python detectors in a Java-only study, and on 2026-09-15 t
 | Agents | Claude_Code, Copilot, OpenAI_Codex in both languages |
 | Outcomes | merged, rejected, open, balanced on agent x outcome |
 | Thesis | `thesis/latex/`, **95 pages**, XeLaTeX only, 0 undefined refs. Chapters (supervisor's order, 2026-11-03): 1 Introduction, 2 Background and Literature Review (all SOLID, smell and metric definitions first, then related work), 3 Methodology (all of the study description, both languages), 4 Results (Java, then Python), 5 Conclusion. Do not add a separate chapter for the definitions (author's decision). Keep cross-references between chapters to a minimum. |
-| Deck | `thesis/presentation/`, **50 slides** (7 parts + backup), XeLaTeX, figures `\input` from the thesis |
+| Deck | `thesis/presentation/Evaluating-Coding-Agent-Quality.pptx`, **62 slides** (7 parts + backup), PowerPoint only (the LaTeX deck was removed). Part order follows the thesis: context, SOLID/smells/metrics, state of the art, method, validation, results, findings. Page numbers are typed text, so reordering slides means rewriting them. |
 | Verifier | `verify_thesis_numbers.py`, **61 checks, 0 FAIL** |
 | Review | `thesis/JURY_REVIEW.md` lists every correction made on 2026-09-15 and 2026-09-26 |
 | Summary | `FINDINGS.md`, results and conclusions for the topic |
