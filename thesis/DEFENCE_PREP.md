@@ -116,8 +116,8 @@ Short answers. Say the first sentence, stop, and let them follow up.
 > self-consistency is 89.7% on 174 entities judged twice.
 
 **"These are LLM labels, not human labels."**
-> Correct, and it is stated as a limitation. LLM judging of SOLID is a validated
-> technique (Pehlivan et al., 2025). Every label records the reason and the source
+> Correct. The judge is a validation tool, not a contribution or a research question.
+> LLM judging of SOLID is a validated technique (Pehlivan et al., 2025). Every label records the reason and the source
 > the judge was shown, and a mechanical audit gate refuses a label whose source is
 > not on disk.
 
@@ -188,8 +188,8 @@ every figure traces to a script. Say one of these:
 
 * *"I did not measure that. What I did measure is ..."* then bridge to something
   you did.
-* *"That is a limitation I state in Section 5.5."* (Say the number of the section.
-  It shows you know your own weaknesses.)
+* *"That is a next step I set out in Section 5.6, Future Work and Perspectives."* (Say
+  the number of the section. It shows you know the scope of your own study.)
 * *"I would have to check the data rather than answer from memory."*
 
 A jury respects "I did not measure that" far more than a confident wrong answer.
@@ -219,11 +219,11 @@ pushed towards.
 
 ## What is still open, so it does not surprise you
 
-* Cover fields (jury president, defence date, topic code) are deliberately blank
-  until the department sets them.
+* Cover fields (defence date, topic code) are deliberately blank until the
+  department sets them. The jury president and reviewer are filled in.
 * Open/Closed is your weakest point on both flanks: precision 0.330 and kappa
   0.122 against DesigniteJava. **Raise it yourself** before they find it. It is in
-  the limitations and in future work.
+  future work.
 * Python has no judge self-consistency measurement. Java does, 89.7%.
 * 7.0% of Python pull requests lost their source, unevenly: 11.0% of rejected,
   14.3% of Copilot's.

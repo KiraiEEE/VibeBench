@@ -212,7 +212,7 @@ check("ISP implementer relationships with a forced stub",
 # --------------------------------------------------- the Python replication
 # Added 2026-09-14 when the thesis became a two-language study. Every value is
 # recomputed from the Python V2 parquets and py2_ label CSVs, never typed in.
-print("\n-- the Python replication (Section 4.9) --")
+print("\n-- the Python replication (Section 4.2) --")
 _ppr = pd.read_parquet(C.CORPUS_DIR / "py_pr_results.parquet")
 _pok = _ppr[_ppr.status == "ok"]
 check("Python curated pull requests", f"{len(_ppr):,}")

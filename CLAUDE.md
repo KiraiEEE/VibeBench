@@ -21,7 +21,7 @@ thesis once described Python detectors in a Java-only study, and on 2026-09-15 t
 | Python | 7,050 curated -> **4,946 analysable** PRs, 2,921 repos (3,974 curated); 980 judged entities |
 | Agents | Claude_Code, Copilot, OpenAI_Codex in both languages |
 | Outcomes | merged, rejected, open, balanced on agent x outcome |
-| Thesis | `thesis/latex/`, **97 pages**, XeLaTeX only, 0 undefined refs |
+| Thesis | `thesis/latex/`, **95 pages**, XeLaTeX only, 0 undefined refs. Chapters (supervisor's order, 2026-11-03): 1 Introduction, 2 Background and Literature Review (all SOLID, smell and metric definitions first, then related work), 3 Methodology (all of the study description, both languages), 4 Results (Java, then Python), 5 Conclusion. Do not add a separate chapter for the definitions (author's decision). Keep cross-references between chapters to a minimum. |
 | Deck | `thesis/presentation/`, **50 slides** (7 parts + backup), XeLaTeX, figures `\input` from the thesis |
 | Verifier | `verify_thesis_numbers.py`, **61 checks, 0 FAIL** |
 | Review | `thesis/JURY_REVIEW.md` lists every correction made on 2026-09-15 and 2026-09-26 |
@@ -100,7 +100,11 @@ not write that the comparison was never run.
   numeric ranges (`0.330--0.890`) are correct. **Check `figures/` too.**
 * **Report all FIVE principles in every table** (say why when one cannot be computed).
 * Lead with macro-per-repo, print counts beside rates.
-* Every caveat goes in ONE limitations section after the conclusion.
+* Every caveat goes in ONE section at the end of the conclusion, "Future Work and Perspectives", worded
+  as what the study covers and the next step, with the facts and numbers kept. Not labelled limitations
+  or weaknesses (supervisor, 2026-11-03). Applies to the thesis; the paper keeps Threats to Validity.
+* The LLM judge is a method, never a contribution or a research question (supervisor, 2026-11-03). RQ2
+  is about the detectors and does not mention the judge.
 * **No citation or number enters the thesis without being checked** against its arXiv/publisher page
   or the data. No invented values anywhere, including cover fields: leave a blank line instead.
 * **Plain academic prose.** No AI-writing tells: no "not X but Y" or "rather than" chains, no

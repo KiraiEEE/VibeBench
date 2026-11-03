@@ -38,9 +38,9 @@ Recorded in `thesis/JURY_REVIEW.md`, sections D to F.
 
 ## Still open
 
-1. **Cover fields.** Jury president, defence date and topic code are blank fill-in lines
-   (`\jurypresident`, `\defencedate`, `\topiccode` in `thesis/latex/main.tex`). Fill them in when
-   the department sets them; never put invented values there.
+1. **Cover fields.** Jury president and reviewer are filled in (2026-11-03). Defence date and topic
+   code are still blank fill-in lines (`\defencedate`, `\topiccode` in `thesis/latex/main.tex`). Fill
+   them in when the department sets them; never put invented values there.
 2. **Merge.** Done on 2026-10-27: everything is on `main`, the only branch.
 3. **Author's own read** of the thesis and deck before submission.
 
