@@ -30,20 +30,15 @@ chapters/
   chapter4_results.tex     Java setup and results; \input's chapter4_python.tex at the end
   chapter4_python.tex      the Python replication (RQ4)
   chapter5_conclusion.tex  answers, contributions, limitations, future work
-  appendix.tex             run order and the label judge
+  appendix.tex             run order and availability
 figures/              one TikZ file per figure, also \input by the defence deck
 ```
 
 ## Before submission
 
-The cover fields that are not yet known are blank lines, defined in `main.tex`:
-
-- `\jurypresident`
-- `\defencedate`
-- `\topiccode`
-
-Replace `\blankfield{...}` with the real text once the department sets them. Do not put guessed
-values there.
+Cover fields are filled in `main.tex`: `\jurypresident`, `\defencedate`. The topic code / ID line
+was removed from the cover at the author's request. `\blankfield{...}` remains available for any
+field the department sets later. Do not put guessed values there.
 
 ## Checks
 
